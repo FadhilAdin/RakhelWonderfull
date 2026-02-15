@@ -1,0 +1,239 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    padding-top:90px; /* offset navbar fixed */
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:90px;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    z-index:1000;
+}
+
+.logo img{
+    height:80px;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.menu li a{
+    text-decoration:none;
+    color:#000;
+    font-weight:550;
+}
+
+.menu li a:hover{
+    text-decoration:underline;
+}
+
+.search{
+    font-size:20px;
+    cursor:pointer;
+}
+
+/* ===== SLIDER ===== */
+.slider{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:100px;
+    color:white;
+    opacity:0;
+    transform:translateX(50px);
+    transition:1s ease;
+}
+
+.slide.active{
+    opacity:1;
+    transform:translateX(0);
+    z-index:1;
+}
+
+.slide h1{
+    font-size:60px;
+    line-height:1.1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#fff;
+    color:#000;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SLIDER ARROW */
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+    z-index:2;
+}
+
+.arrow.left{left:20px;}
+.arrow.right{right:20px;}
+
+/* ===== SECTION ===== */
+section{
+    padding:80px 60px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+/* EVENT */
+.event-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.event-card{
+    border:1px solid #ddd;
+    padding:20px;
+}
+
+/* DESTINASI */
+.dest-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.dest-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.dest-card h3{
+    margin-top:10px;
+}
+
+/* TESTIMONI */
+.testimoni{
+    background:#f5f5f5;
+}
+
+.testi-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.testi-card{
+    background:#fff;
+    padding:20px;
+    border-left:4px solid #000;
+}
+
+/* PANDUAN */
+.panduan-list{
+    max-width:800px;
+    margin:auto;
+}
+
+.panduan-list li{
+    margin-bottom:15px;
+}
+/* ===== FOOTER WONDERFUL INDONESIA ===== */
+.footer {
+    background: linear-gradient(
+        135deg,
+        #e31e24,
+        #f58220,
+        #7b3f98,
+        #0066b3
+    );
+    color: #fff;
+    padding: 60px 60px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: #f1f1f1;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #eee;
+}
+.footer h3 {
+    position: relative;
+}
+
+.footer h3::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background: #fff;
+    display: block;
+    margin-top: 6px;
+}
